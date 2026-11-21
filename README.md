@@ -10,7 +10,6 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Nour%20El%20Houda%20Lassoued-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lassoued-nour-el-houda)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nourelhoudalassoued98@gmail.com)
 
-🟢 **Open to work** — Full Stack Java / DevOps roles · 🇪🇺 EU citizen · France · Luxembourg · Europe · Remote
 
 </div>
 
