@@ -28,6 +28,19 @@ Computer Science Engineer (**ESPRIT, 2025**) building secure, scalable applicati
 
 ---
 
+## 🎓 Certifications
+
+- 🤖 **Agentic AI — 365 Data Science (2026):**
+  [AI Agent Architecture](https://learn.365datascience.com/certificates/CC-B8BDC5DB60) ·
+  [AI Agents in Practice](https://learn.365datascience.com/certificates/CC-DE922DB87C) ·
+  [Chat Apps with OpenAI & LangChain](https://learn.365datascience.com/certificates/CC-4AC3BD74BA) ·
+  [Conversational Memory with LangGraph](https://learn.365datascience.com/certificates/CC-7D1F1EC911) ·
+  [MCP](https://learn.365datascience.com/certificates/CC-B45EAE0AAC)
+- ⚙️ **DevOps Training** (CI/CD, Docker, Kubernetes) — 9antra
+- 🗄️ **Oracle Database Foundations & SQL Programming** — Oracle Academy
+
+---
+
 ## ⭐ Featured Projects
 
 | Project | Description | Stack |
@@ -103,19 +116,6 @@ Computer Science Engineer (**ESPRIT, 2025**) building secure, scalable applicati
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## 🎓 Certifications
-
-- 🤖 **Agentic AI — 365 Data Science (2026):**
-  [AI Agent Architecture](https://learn.365datascience.com/certificates/CC-B8BDC5DB60) ·
-  [AI Agents in Practice](https://learn.365datascience.com/certificates/CC-DE922DB87C) ·
-  [Chat Apps with OpenAI & LangChain](https://learn.365datascience.com/certificates/CC-4AC3BD74BA) ·
-  [Conversational Memory with LangGraph](https://learn.365datascience.com/certificates/CC-7D1F1EC911) ·
-  [MCP](https://learn.365datascience.com/certificates/CC-B45EAE0AAC)
-- ⚙️ **DevOps Training** (CI/CD, Docker, Kubernetes) — 9antra
-- 🗄️ **Oracle Database Foundations & SQL Programming** — Oracle Academy
 
 ---
 
