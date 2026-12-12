@@ -22,7 +22,7 @@ Computer Science Engineer (**ESPRIT, 2025**) building secure, scalable applicati
 - 🔧 **Full Stack** — Spring Boot (Java 17/21) REST APIs secured with Spring Security, JWT & OAuth2 · Angular & React frontends
 - ⚙️ **DevOps** — Docker, Kubernetes, ArgoCD (GitOps), GitHub Actions & Jenkins pipelines
 - 📊 **Observability** — Prometheus & Grafana monitoring
-- 🤖 **AI** — Claude API integration, AI-assisted development, AI agents (LangChain, LangGraph, MCP)
+- 🤖 **AI** — LLM integration via the Groq API, AI-assisted development (Claude Code), AI agents (LangChain, LangGraph, MCP)
 - 💼 **Experience** — Full Stack Developer at **Easy VTC** (Orléans, France) · Full Stack & DevOps final-year internship at **Bee Coders**
 
 ---
@@ -44,7 +44,7 @@ Computer Science Engineer (**ESPRIT, 2025**) building secure, scalable applicati
 
 | Project | Description | Stack |
 |---|---|---|
-| 🎯 [**JobRadar**](https://github.com/NourLassoued/JobRadar) | AI-powered job aggregation platform: smart job scoring with the Claude API, France Travail API import, OAuth2 login (Google, LinkedIn), CI/CD | Spring Boot · Angular · PostgreSQL · Supabase · Docker · GitHub Actions · Claude API |
+| 🎯 [**JobRadar**](https://github.com/NourLassoued/JobRadar) | AI-powered job aggregation platform: smart job scoring with an LLM via the Groq API, France Travail API import, OAuth2 login (Google, LinkedIn), CI/CD | Spring Boot · Angular · PostgreSQL · Supabase · Docker · GitHub Actions · Groq API (LLM) |
 | 🏠 [**Home Services Platform (PFE)**](https://github.com/NourLassoued/projetpfe2025) | Microservices platform with real-time messaging, RBAC security, AI chatbot, deployed on Kubernetes with GitOps and monitored with Prometheus/Grafana | Spring Boot · Angular · PostgreSQL · WebSocket · Docker · Kubernetes · ArgoCD |
 | 💪 [**Vitonva – Health & Fitness Tracker**](https://github.com/NourLassoued/Vitonva-Health-Fitness) | Workout tracking app with REST API and performance dashboards | Spring Boot · Angular |
 | 🥗 [**BMI & Calorie Calculator**](https://github.com/NourLassoued/BMI-Calorie-Calculator-App) | Responsive app with event-driven notifications and history | MongoDB · Express · React · Node.js · Kafka |
@@ -101,7 +101,8 @@ Computer Science Engineer (**ESPRIT, 2025**) building secure, scalable applicati
 ![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
 
 ### 🤖 AI & LLM
-![Claude](https://img.shields.io/badge/Claude_API_%26_Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq_API_%28LLM%29-F55036?style=for-the-badge&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
